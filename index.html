@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Form Project</title>
+
+  <!-- Connecting CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>User Form</h1>
+
+  <div class="form-container">
+
+    <!-- Name Field -->
+    <div class="form-group">
+      <label>Name:</label>
+      <input type="text" id="name" placeholder="Enter Name">
+    </div>
+
+    <!-- Email Field -->
+    <div class="form-group">
+      <label>Email:</label>
+      <input type="email" id="email" placeholder="Enter Email">
+    </div>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+    <!-- Submit Button -->
+    <button onclick="submitForm()">Submit</button>
+
+  </div>
+
+  <h2>Users List</h2>
+  <ul id="userList"></ul>
+
+  <!-- Connecting JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
